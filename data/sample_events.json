@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "type": "Railway",
+    "location": "Platform 4",
+    "events": [
+      {"name": "Rajdhani Express", "time": "10:30 AM", "passengers": 1200},
+      {"name": "Rajdhani Special Express", "time": "10:40 AM", "passengers": 900}
+    ],
+    "description": "Similar names and close arrival times."
+  },
+  {
+    "id": 2,
+    "type": "Product Launch",
+    "location": "Tech Store, Sector 5",
+    "events": [
+      {"name": "CyberGame 2026 Launch", "time": "12:00 PM", "expected_crowd": 5000}
+    ],
+    "description": "High-hype gaming event in a small urban space."
+  }
+]
